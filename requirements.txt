@@ -1,0 +1,11 @@
+# Tested with Python 3.13 on CPU. Older versions of these packages will most likely work too.
+numpy==2.5.3
+opencv-python==5.0.0.93
+matplotlib==3.11.2
+pillow==13.0.0
+scikit-image==0.26.0
+scikit-learn==1.9.1
+torch==2.16.0
+jupyter
+# optional, only for USE_PRETRAINED = True in project 8:
+# torchvision
